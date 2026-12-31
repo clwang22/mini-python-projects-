@@ -3,7 +3,7 @@ food = []
 prices = []
 total = 0
 import time
-print("--------------Welcome to Callan's --------------")
+print("--------------Welcome to the shop! --------------")
 
 
 time.sleep(1) # Adding a small delay to simulate a more interactive experience for the user.
